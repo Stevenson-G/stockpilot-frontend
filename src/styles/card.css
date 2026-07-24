@@ -1,0 +1,35 @@
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13.75rem, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.5625rem;
+}
+
+.summary-card {
+    background: white;
+    border-radius: 0.75rem;
+    padding: 1.25rem;
+    box-shadow: var(--shadow);
+}
+
+.summary-card h3 {
+    color: gray;
+    margin-bottom: 0.625rem;
+}
+
+.summary-card p {
+    font-size: 1.875rem;
+    font-weight: bold;
+}
+
+.chart-card {
+    margin-top: 1.875rem;
+    background: white;
+    padding: 1.25rem;
+    border-radius: 0.75rem;
+    box-shadow: var(--shadow);
+}
+
+.chart-card h2 {
+    margin-bottom: 1.25rem;
+}

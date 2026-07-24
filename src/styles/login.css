@@ -1,0 +1,51 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: var(--background);
+}
+
+.login-card {
+    width: 26.25rem;
+    background: var(--surface);
+    padding: 2.5rem;
+    border-radius: 1rem;
+    box-shadow: var(--shadow);
+}
+
+.login-card h1 {
+    text-align: center;
+    margin-bottom: 0.625rem;
+    color: var(--primary);
+}
+
+.login-card p {
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: 1.875rem;
+}
+
+.auth-link{
+
+    margin-top:1.5rem;
+
+    text-align:center;
+
+}
+
+.auth-link span{
+
+    color:var(--primary);
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+.auth-link span:hover{
+
+    text-decoration:underline;
+
+}

@@ -1,0 +1,103 @@
+.layout{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ---------- SIDEBAR ---------- */
+
+.sidebar{
+    width:15.625rem;
+
+    display:flex;
+    flex-direction:column;
+
+    padding:var(--space-xl);
+
+    background:var(--surface);
+
+    border-right:1px solid var(--border);
+}
+
+.logo{
+    margin-bottom:2.5rem;
+
+    color:var(--primary);
+}
+
+.sidebar nav{
+    display:flex;
+    flex-direction:column;
+
+    gap:var(--space-sm);
+}
+
+.sidebar nav a{
+    display:flex;
+    align-items:center;
+
+    gap:var(--space-md);
+
+    padding:var(--space-md) var(--space-lg);
+
+    border-radius:var(--radius);
+
+    color:var(--text-light);
+
+    transition:0.2s;
+}
+
+.sidebar nav a:hover{
+    background:#eef4ff;
+    color:var(--primary);
+}
+
+.sidebar nav a.active{
+    background:var(--primary);
+    color:white;
+}
+
+/* ---------- CONTENIDO ---------- */
+
+.content{
+    flex:1;
+
+    display:flex;
+    flex-direction:column;
+}
+
+/* ---------- NAVBAR ---------- */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    height:4.375rem; 
+
+    padding:0 1.875rem;
+
+    background:var(--surface);
+
+    border-bottom:1px solid var(--border);
+}
+
+.navbar-user{
+    display:flex;
+    align-items:center;
+
+    gap:var(--space-lg);
+}
+
+.logout-button{
+    width:auto;
+
+    padding:0.625rem 1.125rem;
+}
+
+/* ---------- MAIN ---------- */
+
+main{
+    flex:1;
+
+    padding:1.875rem;
+}

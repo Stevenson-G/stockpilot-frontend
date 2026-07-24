@@ -1,0 +1,41 @@
+.button{
+
+    padding:var(--space-md);
+
+    border:none;
+
+    border-radius:var(--radius);
+
+    background:var(--primary);
+
+    color:var(--surface);
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:
+        background-color .2s,
+        opacity .2s;
+
+}
+
+.button-full{
+
+    width:100%;
+
+}
+
+.button:hover:not(:disabled){
+
+    background:var(--primary-hover);
+
+}
+
+.button:disabled{
+
+    opacity:.6;
+
+    cursor:not-allowed;
+
+}

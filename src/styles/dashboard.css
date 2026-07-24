@@ -1,0 +1,24 @@
+.dashboard-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.875rem; /* 30px */
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem; /* 20px */
+}
+
+.tables-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+@media (max-width: 68.75rem) { /* 1100px */
+    .charts-grid,
+    .tables-grid {
+        grid-template-columns: 1fr;
+    }
+}

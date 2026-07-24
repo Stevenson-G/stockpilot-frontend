@@ -1,0 +1,245 @@
+.settings-container{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:2rem;
+
+}
+
+.settings-card{
+
+    background:#fff;
+
+    border-radius:0.75rem;
+
+    padding:2rem;
+
+    box-shadow:0 0.125rem 0.5rem rgba(0,0,0,.08);
+
+}
+
+.settings-card h2{
+
+    margin-bottom:1.5rem;
+
+}
+
+.members-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:1.5rem;
+
+}
+
+.invite-button{
+
+    border:none;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    padding:.75rem 1.25rem;
+
+    border-radius:.5rem;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+.invite-button:hover{
+
+    background:#1d4ed8;
+
+}
+
+.members-table{
+
+    width:100%;
+
+    overflow-x:auto;
+
+}
+
+.members-table table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.members-table th{
+
+    text-align:left;
+
+    padding:1rem;
+
+    border-bottom:0.125rem solid #e5e7eb;
+
+    font-weight:600;
+
+}
+
+.members-table td{
+
+    padding:1rem;
+
+    border-bottom:0.0625rem solid #e5e7eb;
+
+}
+
+.members-table tbody tr:hover{
+
+    background:#f8fafc;
+
+}
+
+.modal-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:1000;
+
+}
+
+.modal{
+
+    background:#fff;
+
+    width:100%;
+
+    max-width:30rem;
+
+    border-radius:.75rem;
+
+    padding:2rem;
+
+    box-shadow:0 .5rem 2rem rgba(0,0,0,.2);
+
+}
+
+.modal h2{
+
+    margin-bottom:1.5rem;
+
+}
+
+.modal-actions{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:1rem;
+
+    margin-top:1.5rem;
+
+}
+
+.modal{
+
+    background:#fff;
+
+    width:100%;
+
+    max-width:34rem;
+
+    border-radius:.75rem;
+
+    padding:2rem;
+
+    box-shadow:0 .5rem 2rem rgba(0,0,0,.2);
+
+}
+
+.invite-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1rem;
+
+    margin-top:1.5rem;
+
+}
+
+.invite-form label{
+
+    font-weight:600;
+
+    color:#1f2937;
+
+}
+
+.invite-form input{
+
+    width:100%;
+
+    padding:.875rem 1rem;
+
+    border:1px solid #d1d5db;
+
+    border-radius:.5rem;
+
+    font-size:1rem;
+
+    outline:none;
+
+}
+
+.invite-form input:focus{
+
+    border-color:#2563eb;
+
+}
+
+.modal-actions{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:1rem;
+
+    margin-top:.5rem;
+
+}
+
+.invitation-card{
+
+    border:1px solid #e5e7eb;
+
+    border-radius:.75rem;
+
+    padding:1.5rem;
+
+    margin-top:1rem;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}

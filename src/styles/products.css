@@ -1,0 +1,69 @@
+.product-toolbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
+    gap:var(--space-xl);
+
+    margin:1.5rem 0;
+
+}
+
+.product-search{
+
+    flex:1;
+
+}
+
+.toolbar-input{
+
+    margin-bottom:0;
+
+}
+
+.new-product-button{
+
+    width:auto;
+
+    padding:var(--space-md) 1.25rem;
+
+}
+
+.actions{
+
+    display:flex;
+
+    gap:var(--space-md);
+
+}
+
+.actions button{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font-size:var(--font-md);
+
+    color:var(--text-light);
+
+    transition:color .2s;
+
+}
+
+.actions button:hover{
+
+    color:var(--primary);
+
+}
