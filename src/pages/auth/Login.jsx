@@ -70,7 +70,7 @@ export default function Login() {
 
             <div className="login-card">
 
-                <h1>CRM Negocios</h1>
+                <h1>StockPilot</h1>
 
                 <p>
                     Gestiona tu empresa fácilmente
