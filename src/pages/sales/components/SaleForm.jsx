@@ -14,12 +14,21 @@ export default function SaleForm({
 
     function handleAddProduct(product) {
 
-        const exists = items.find(
-            item => item.id === product.id
-        );
+        const exists = items.find(item => item.id === product.id);
 
         if (exists) {
+
+            setItems(items.map(item =>
+                item.id === product.id
+                    ? {
+                        ...item,
+                        quantity: item.quantity + 1
+                    }
+                    : item
+            ));
+
             return;
+
         }
 
         setItems([
@@ -29,6 +38,18 @@ export default function SaleForm({
                 quantity: 1
             }
         ]);
+
+    }
+
+    function handleQuantityChange(productId, quantity) {
+
+        if (quantity < 1) return;
+
+        setItems(items.map(item =>
+            item.id === productId
+                ? { ...item, quantity }
+                : item
+        ));
 
     }
 
@@ -109,9 +130,29 @@ export default function SaleForm({
                                     {item.name}
                                 </strong>
 
-                                <p>
-                                    Cantidad: {item.quantity}
-                                </p>
+                                <div className="quantity-control">
+
+                                    <button
+                                        type="button"
+                                        onClick={() =>
+                                            handleQuantityChange(item.id, item.quantity - 1)
+                                        }
+                                    >
+                                        -
+                                    </button>
+
+                                    <span>{item.quantity}</span>
+
+                                    <button
+                                        type="button"
+                                        onClick={() =>
+                                            handleQuantityChange(item.id, item.quantity + 1)
+                                        }
+                                    >
+                                        +
+                                    </button>
+
+                                </div>
 
                                 <p>
                                     Precio: {Number(item.price).toFixed(2)} €
